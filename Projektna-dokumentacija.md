@@ -1,15 +1,25 @@
 ## Sadržaj
 
-1. Uvod
-2. Pregled projekta <br/>
-    2.1. Projektni tim<br/>
-    2.2. Terminski plan<br/>
-    2.3. Proračun projekta
-3. Plan projekta    
-    3.1. Svrha
-    3.2. Sistemska svojstva
-    3.3. Funkcionalnost aplikacije
-4. Ponuda kupcu
+<ol>
+<li>Uvod</li>
+<li>
+    Pregled projekta
+    <ol>
+        <li>Projektni tim</li>
+        <li>Terminski plan</li>
+        <li>Proračun projekta</li>
+    </ol>
+</li>
+<li> 
+Plan projekta 
+<ol>
+<li>Svrha</li>
+<li>Sistemska svojstva</li>
+<li>Funkcionalnost aplikacije</li>
+</ol>
+</li>
+<li>Ponuda kupcu</li>
+</ol>
 
 # 1. Uvod
 
