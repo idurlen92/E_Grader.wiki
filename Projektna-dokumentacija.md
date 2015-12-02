@@ -1,9 +1,9 @@
 ## Sadržaj
 
 1. Uvod
-2. Pregled projekta 
-    2.1. Projektni tim
-    2.2. Terminski pln
+2. Pregled projekta <br/>
+    2.1. Projektni tim<br/>
+    2.2. Terminski plan<br/>
     2.3. Proračun projekta
 3. Plan projekta    
     3.1. Svrha
