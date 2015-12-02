@@ -21,6 +21,8 @@ Plan projekta
 <li>Ponuda kupcu</li>
 </ol>
 
+
+
 # 1. Uvod
 
 Motivacija za izradu aplikacije je digitalizacija i olakšavanje administracije ocjena učenika u osnovnim školama.
