@@ -23,8 +23,12 @@ Plan projekta
 
 
 
-# 1. Uvod
+<h2 style="color: red;">1. Uvod</h2>
 
 Motivacija za izradu aplikacije je digitalizacija i olakšavanje administracije ocjena učenika u osnovnim školama.
+Trenutno je izdana Web aplikacija od strane CARNet-a, koji je potpuno ovisan o Web-u, što znači da bez Internetske konekcije korisnik nema pristup aplikaciji.
+Zbog prevelike ovisnosti aplikacije o Internetu, pojavila se potreba za korištenjem aplikacije i bez internetske veze. Ovdje sam došao na ideju izrade desktop aplikacije kojom bi profesori imali automatiziran pristup podacima o učenicima i ocjenama.
+
+<h2>Pregled projekta</h2>
 
 Članovi tima: Ivan Durlen 
