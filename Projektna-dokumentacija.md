@@ -39,9 +39,21 @@ Aplikacija ima nekoliko uloga:<br/>
 
 Administrator je odgovoran za kreiranje korisnika - učenici i profesori, te za kreiranje razreda, dodjeljivanje
 razrednika razredu i za svrstavanje učenika u razrede.
-Uloga profesora je zam
 
-<h3>1.2. 
+Uloga profesora je odgovorna za dodjeljivanje ocjena učenicima iz pojedinih predmeta. Budući da je aplikacija namijenjena za osnivne škole, od 1. do 4. razreda, svaki razred u svakoj školi ima unaprijed predodređene predmete (Hrvatski jezik, Matematika, Priroda i društvo, ...).
+
+Uloga učenika omogućuje isključivo pregled učenikovih ocjena iz svih predmeta koje učenik pohađa.
+
+<h3>1.2. Reference</h3>
+Na ovom repozitoriju se mogu naće sljedeće dodatne informacije:
+<ul>
+<li>Tehnička dokumentacija</li>
+<li>Izvorni kod</li>
+<li>Aplikacija</li>
+<ul>
+
+<h3>1.3. Pregled</h3>
+Ostatak dokumenta sadrži sistemska svojstva koja opisuju perspektivu proizvoda, funkcionalnosti aplikacije, karakteristike korisnika, ograničenja te raspodjela zahtjeva.
 
 <h2>2. Pregled projekta</h2>
 
