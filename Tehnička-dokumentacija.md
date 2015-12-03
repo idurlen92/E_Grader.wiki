@@ -1,3 +1,4 @@
+<h2>Sadržaj</h2>
 <ol>
 <li>Uvod</li>
 <ol>
@@ -23,3 +24,5 @@
 <li>ERA model</li>
 <li>Dijagram klasa</li>
 </ol>
+
+<h2>1. Uvod</h2>
