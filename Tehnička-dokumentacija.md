@@ -49,4 +49,20 @@ Također, zahtjev aplikacije je prethodno instaliran PostgreSQL server, gdje će
 <h2>3. Značajke aplikacije</h2>
 <h3>3.1. ERA dijagram</h3>
 ![ERA](https://github.com/idurlen92/E_Grader/blob/master/Slike/EGrader_ERA.jpeg?raw=true)
+<br/><br/>
+Čitanje ERA modela počinje s korisnicima. Postoji 3 tipa korisnika u aplikaciji:
+<ul>
+<li>Administrator</li>
+<li>Učitelj</li>
+<li>Učenik</li>
+</ul>
+U modelu je prikazano škole 8 tablica, a objašnjenje samog dijagrama nalazi se ispod.
 
+Svaka škola ima svog administratora, te svaki učitelj radi u točno jednoj školi.
+Svaka škola ima više razreda, a svaki učenik pripada točno jednom razredu (i točno jednoj školi).
+
+Svaka škola ima iste predmete, te se svi predmeti predaju u svakoj školi.
+Predmeti imaju svoje jedinstvene rubrike - jedna rubrika pripada jednom predmetu, te svaki predmet ima jednu ili više rubrika.
+
+Što se tiče ocjena, jedan učenik u jednom danu iz jednog predmeta može dobiti jednu ocjenu.
+U aplikaciji je ograničeno čak da ocjena iz pojedine rubrike pojedinog predmeta može biti unesena samo jednom u istom mjesecu.
