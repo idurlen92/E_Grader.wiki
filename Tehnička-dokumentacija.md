@@ -81,6 +81,6 @@ U aplikaciji je ograničeno čak da ocjena iz pojedine rubrike pojedinog predmet
 <br/><h3>3.4. Dijagram klasa </h3>
 ![](https://github.com/idurlen92/E_Grader/blob/master/Resursi/klas.jpg?raw=true)
 
-<br/>3.5. XML<br/>
+<br/><h3/>3.5. XML</h3>
 se nalazi na [linku](https://github.com/idurlen92/E_Grader/blob/master/Resursi/EGrader.XML)
 
