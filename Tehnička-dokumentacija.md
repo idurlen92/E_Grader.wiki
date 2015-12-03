@@ -68,5 +68,9 @@ Predmeti imaju svoje jedinstvene rubrike - jedna rubrika pripada jednom predmetu
 Što se tiče ocjena, jedan učenik u jednom danu iz jednog predmeta može dobiti jednu ocjenu.
 U aplikaciji je ograničeno čak da ocjena iz pojedine rubrike pojedinog predmeta može biti unesena samo jednom u istom mjesecu.
 
-<h3>3.2. Dijagram klasa</h3>
-TODO:
+<h3>3.2. Dijagrami aktivnosti</h3>
+![Kifla](https://github.com/idurlen92/E_Grader/blob/master/Resursi/Login.jpg?raw=true)
+<br/>
+![Ae](https://github.com/idurlen92/E_Grader/blob/master/Resursi/Kreiranje%20ucenika.jpg?raw=true)
+<br/>
+![aefea](https://raw.githubusercontent.com/idurlen92/E_Grader/master/Resursi/Pregled%20ocjena.jpg)
