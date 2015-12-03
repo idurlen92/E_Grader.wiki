@@ -8,12 +8,12 @@
 <li>Zahtjevi</li>
 </ol>
 <li>Značajke aplikacije</li>
-<ol><li>Dijagram slučajeva korištenja </li>
-<li>Registracija korisničkih podataka</li>
-<li>Unos nove evidencije</li>
-<li>Prikaz na karti</li>
+<ol>
+<li>Dijagram slučajeva korištenja </li>
+<li>TODO:</li>
 <li>ERA model</li>
 <li>Dijagram klasa</li>
+</ol>
 </ol>
 
 <h2>1. Uvod</h2>
