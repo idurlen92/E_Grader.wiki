@@ -64,12 +64,24 @@ Uloga profesora je odgovorna za dodjeljivanje ocjena učenicima iz pojedinih pre
 
 Uloga učenika omogućuje isključivo pregled učenikovih ocjena iz svih predmeta koje učenik pohađa.
 
-<h3>3. Plan projekta</h3>
+<h2>3. Plan projekta</h2>
 Planiranje projekta je proces čiji je ishod shvaćanje funkcioniranja postojećeg sustava.
 Ovdje je obavezna suradnja izvođača projekta i naručitelja projekta kako bi se što bolje i kvalitetnije opisao i shvatio postojeći sustav te kako bi se izradila dobra struktura budućeg sustava.
 
 U ovome projektu je najviše komunikacije postignuto s temeljnim korisnicima aplikacije - profesorima.
 Dakle, detaljno su analiziranje njihove specifikacije i zahtjevi, kako bi se razvoj projekta nastavio razvijati u dobrom smjeru.
 
- 
+<h3>3.1. Projektni tim</h3>
+Projektni tim se sastoji od samo jedne osobe, mene, koja je obuhvatila sve uloge u procesu razvoja ovog programskog proizvoda, a uloge su:
+<ol>
+<li>Projektni menadžer</li>
+<li>Softver developer</li>
+<li>Tester</li>
+</ol>
+
+<h3>3.2. Terminski plan</h3>
+
+
+
+<h3>3.3. Proračan projekta</h3>
 
