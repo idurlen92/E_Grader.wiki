@@ -83,9 +83,10 @@ Projektni tim se sastoji od samo jedne osobe, mene, koja je obuhvatila sve uloge
 Terminski plan predstavlja popis svih aktivnosti s definiralnim vremenom trajanja, terminom početka i završetka trajanja i dodanim resursima koji su potrebni da se aktivnost izvrši.
 
 Sam tijek projekta je već opisan u uvodnom dijelu, gdje piše da je projekt razvijan prema faznom pristupu razvoja, prema vodopadnom modelu.
+![Gant_Diagram](https://raw.githubusercontent.com/idurlen92/E_Grader/master/Slike/MS%20Project%20-%20Ganttov%20dijagram.png)
 
 <h3>3.3. Proračun projekta</h3>
-//TODO:
+
 
 <h2>4. Ponuda kupcu</h2>
 Nalazi se u glavnom repozitoriju, "Ponuda naručitelju.pdf"
