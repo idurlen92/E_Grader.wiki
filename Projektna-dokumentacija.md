@@ -1,4 +1,4 @@
-## Sadržaj
+<h2>Sadržaj</h2>
 
 <ol>
 <li>Uvod</li>
@@ -84,9 +84,9 @@ Terminski plan predstavlja popis svih aktivnosti s definiralnim vremenom trajanj
 
 Sam tijek projekta je već opisan u uvodnom dijelu, gdje piše da je projekt razvijan prema faznom pristupu razvoja, prema vodopadnom modelu.
 
-<h3>3.3. Proračan projekta</h3>
+<h3>3.3. Proračun projekta</h3>
 //TODO:
 
 <h2>4. Ponuda kupcu</h2>
-//TODO: Nalazi se u glavnom repozitoriju, "Ponuda naručitelju.pdf"
+Nalazi se u glavnom repozitoriju, "Ponuda naručitelju.pdf"
 
