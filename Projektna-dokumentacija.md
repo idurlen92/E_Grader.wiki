@@ -29,7 +29,7 @@ Plan projekta
 
 <p>Motivacija za izradu aplikacije je digitalizacija i olakšavanje administracije ocjena učenika u osnovnim školama.
 Trenutno je izdana Web aplikacija od strane CARNet-a, koji je potpuno ovisan o Web-u, što znači da bez Internetske konekcije korisnik nema pristup aplikaciji.
-Zbog prevelike ovisnosti aplikacije o Internetu, pojavila se potreba za korištenjem aplikacije i bez internetske veze. Ovdje sam došao na ideju izrade desktop aplikacije kojom bi profesori imali automatiziran pristup podacima o učenicima i ocjenama.</p>
+Zbog prevelike ovisnosti aplikacije o Internetu, pojavila se potreba za korištenjem aplikacije i bez internetske veze. Ovdje sam došao na ideju izrade desktop aplikacije kojom bi učitelji imali automatiziran pristup podacima o učenicima i ocjenama.</p>
 <p>
 Programski proizvod je razvijan prema faznom pristupu razvoja, prema vodopadnom modelu.
 Projekt je započet analizom problemske domene, nakon kojih je izrađen grubi opis budućeg sustava i njegovo funkcioniranje. Zatim je slijedila analiza i specifikacija zahtjeva.
@@ -53,14 +53,14 @@ Također, nakon testiranja, potvrđena je prisustnost vrlo malo grešaka u aplik
 Aplikacija ima nekoliko uloga:<br/>
 <ul>
 <li>Administrator</li>
-<li>Profesor</li>
+<li>Učitelj</li>
 <li>Učenik</li>
 </ul>
 
-Administrator je odgovoran za kreiranje korisnika - učenici i profesori, te za kreiranje razreda, dodjeljivanje
+Administrator je odgovoran za kreiranje korisnika - učenici i učitelji, te za kreiranje razreda, dodjeljivanje
 razrednika razredu i za svrstavanje učenika u razrede.
 
-Uloga profesora je odgovorna za dodjeljivanje ocjena učenicima iz pojedinih predmeta. Budući da je aplikacija namijenjena za osnivne škole, od 1. do 4. razreda, svaki razred u svakoj školi ima unaprijed predodređene predmete (Hrvatski jezik, Matematika, Priroda i društvo, ...).
+Uloga učitelja je odgovorna za dodjeljivanje ocjena učenicima iz pojedinih predmeta. Budući da je aplikacija namijenjena za osnivne škole, od 1. do 4. razreda, svaki razred u svakoj školi ima unaprijed predodređene predmete (Hrvatski jezik, Matematika, Priroda i društvo, ...).
 
 Uloga učenika omogućuje isključivo pregled učenikovih ocjena iz svih predmeta koje učenik pohađa.
 
@@ -68,7 +68,7 @@ Uloga učenika omogućuje isključivo pregled učenikovih ocjena iz svih predmet
 Planiranje projekta je proces čiji je ishod shvaćanje funkcioniranja postojećeg sustava.
 Ovdje je obavezna suradnja izvođača projekta i naručitelja projekta kako bi se što bolje i kvalitetnije opisao i shvatio postojeći sustav te kako bi se izradila dobra struktura budućeg sustava.
 
-U ovome projektu je najviše komunikacije postignuto s temeljnim korisnicima aplikacije - profesorima.
+U ovome projektu je najviše komunikacije postignuto s temeljnim korisnicima aplikacije - učiteljima.
 Dakle, detaljno su analiziranje njihove specifikacije i zahtjevi, kako bi se razvoj projekta nastavio razvijati u dobrom smjeru.
 
 <h3>3.1. Projektni tim</h3>
