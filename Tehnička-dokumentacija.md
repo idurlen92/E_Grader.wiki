@@ -3,11 +3,9 @@
 <li>Uvod</li>
 <li>Opis aplikacije</li>
 <ol>
-<li>Perspektiva proizvoda</li>
-<li>Funkcije aplikacije</li>
-<li>Grupe korisnika</li>
-<li>Ograničenja</li>
-<li>Pretpostavke i ovisnosti</li>
+<li>Funkcionalnost aplikacije</li>
+<li>Uloge u aplikaciji</li>
+<li>Zahtjevi</li>
 </ol>
 <li>Značajke aplikacije</li>
 <ol><li>Dijagram slučajeva korištenja </li>
@@ -44,3 +42,5 @@ Administrator je odgovoran za kreiranje korisnika - učenici i profesori, te za 
 Uloga učitelja je odgovorna za dodjeljivanje ocjena učenicima iz pojedinih predmeta. Budući da je aplikacija namijenjena za osnivne škole, od 1. do 4. razreda, svaki razred u svakoj školi ima unaprijed predodređene predmete (Hrvatski jezik, Matematika, Priroda i društvo, ...).
 
 Uloga učenika omogućuje isključivo pregled učenikovih ocjena iz svih predmeta koje učenik pohađa.
+
+<h3>2.3. Zahtjevi aplikacije</h3>
