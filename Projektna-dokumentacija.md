@@ -5,7 +5,7 @@
 <li>
     Pregled projekta
     <ol>
-        <li>Svrha</li>
+        <li>Pregled projekta</li>
         <li>Sistemska svojstva</li>
         <li>Funkcionalnost aplikacije</li>
     </ol>
@@ -63,4 +63,13 @@ razrednika razredu i za svrstavanje učenika u razrede.
 Uloga profesora je odgovorna za dodjeljivanje ocjena učenicima iz pojedinih predmeta. Budući da je aplikacija namijenjena za osnivne škole, od 1. do 4. razreda, svaki razred u svakoj školi ima unaprijed predodređene predmete (Hrvatski jezik, Matematika, Priroda i društvo, ...).
 
 Uloga učenika omogućuje isključivo pregled učenikovih ocjena iz svih predmeta koje učenik pohađa.
+
+<h3>3. Plan projekta</h3>
+Planiranje projekta je proces čiji je ishod shvaćanje funkcioniranja postojećeg sustava.
+Ovdje je obavezna suradnja izvođača projekta i naručitelja projekta kako bi se što bolje i kvalitetnije opisao i shvatio postojeći sustav te kako bi se izradila dobra struktura budućeg sustava.
+
+U ovome projektu je najviše komunikacije postignuto s temeljnim korisnicima aplikacije - profesorima.
+Dakle, detaljno su analiziranje njihove specifikacije i zahtjevi, kako bi se razvoj projekta razvijati u dobrom smjeru.
+
+ 
 
