@@ -27,7 +27,7 @@ Plan projekta
 
 <strong>Članovi tima:</strong> Ivan Durlen, 3. godina IS, izvanredni student
 
-<p style="text-align: justify;">Motivacija za izradu aplikacije je digitalizacija i olakšavanje administracije ocjena učenika u osnovnim školama.
+<p style="text-align: justify">Motivacija za izradu aplikacije je digitalizacija i olakšavanje administracije ocjena učenika u osnovnim školama.
 Trenutno je izdana Web aplikacija od strane CARNet-a, koji je potpuno ovisan o Web-u, što znači da bez Internetske konekcije korisnik nema pristup aplikaciji.</p>
 Zbog prevelike ovisnosti aplikacije o Internetu, pojavila se potreba za korištenjem aplikacije i bez internetske veze. Ovdje sam došao na ideju izrade desktop aplikacije kojom bi profesori imali automatiziran pristup podacima o učenicima i ocjenama.
 
