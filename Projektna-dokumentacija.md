@@ -13,7 +13,7 @@
 <li> 
 Plan projekta 
 <ol>
-<li>Projektni tum</li>
+<li>Projektni tim</li>
 <li>Terminski plan</li>
 <li>Proračun projekta</li>
 </ol>
@@ -80,8 +80,13 @@ Projektni tim se sastoji od samo jedne osobe, mene, koja je obuhvatila sve uloge
 </ol>
 
 <h3>3.2. Terminski plan</h3>
+Terminski plan predstavlja popis svih aktivnosti s definiralnim vremenom trajanja, terminom početka i završetka trajanja i dodanim resursima koji su potrebni da se aktivnost izvrši.
 
-
+Sam tijek projekta je već opisan u uvodnom dijelu, gdje piše da je projekt razvijan prema faznom pristupu razvoja, prema vodopadnom modelu.
 
 <h3>3.3. Proračan projekta</h3>
+//TODO:
+
+<h2>4. Ponuda kupcu</h2>
+//TODO: Nalazi se u glavnom repozitoriju, "Ponuda naručitelju.pdf"
 
