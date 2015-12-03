@@ -9,10 +9,8 @@
 </ol>
 <li>Značajke aplikacije</li>
 <ol>
-<li>Dijagram slučajeva korištenja </li>
-<li>TODO:</li>
 <li>ERA model</li>
-<li>Dijagram klasa</li>
+<li>TODO: ostalo</li>
 </ol>
 </ol>
 
@@ -47,4 +45,8 @@ Uloga učenika omogućuje isključivo pregled učenikovih ocjena iz svih predmet
 
 Aplikacija radi na svim Windows operacijskim sustavima, gdje je instaliran .NET Framework 4.4 ili više.
 Također, zahtjev aplikacije je prethodno instaliran PostgreSQL server, gdje će biti smještena baza aplikacije.
+
+<h2>3. Značajke aplikacije</h2>
+<h3>3.1. ERA dijagram</h3>
+![ERA](https://github.com/idurlen92/E_Grader/blob/master/Slike/EGrader_ERA.jpeg?raw=true)
 
