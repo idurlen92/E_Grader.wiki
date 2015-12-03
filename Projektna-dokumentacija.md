@@ -37,3 +37,8 @@ Nakon tih faza, počeo je stvarni razvoj projekta - implementacija proizvoda.
 U toj fazi sam se vratio nakon nekog vremena nakon analizu i specifikaciju zahtjeva radi promjene potreba korisnika i drugačijih poslonih pravila. Ovdje se također obuhvatilo testiranje sustava i pojedinih modula.
 Na kraju implementacije je slijedila isporuka programskog proizvoda. 
 
+<h2>2. Pregled projekta</h2>
+<h3>2.1. Svrha projekta</h3>
+U skladu s IEEE standardom, ovaj dokument pružati će opis funkcionalnosti aplikacije E-imenik. U dokumentu se nalaze tehničke, softverske te korisničke specifikacije.
+
+
