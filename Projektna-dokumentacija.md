@@ -90,6 +90,7 @@ Sam tijek projekta je već opisan u uvodnom dijelu, gdje piše da je projekt raz
 
 <h3>3.3. Proračun projekta</h3>
 
+![Troskovi](https://github.com/idurlen92/E_Grader/blob/master/Slike/Tro%C5%A1kovi%20projekta.png?raw=true)
 
 <h2>4. Ponuda kupcu</h2>
 Nalazi se u glavnom repozitoriju, "Ponuda naručitelju.pdf"
