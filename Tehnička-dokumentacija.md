@@ -1,11 +1,6 @@
 <h2>Sadržaj</h2>
 <ol>
 <li>Uvod</li>
-<ol>
-<li>Svrha</li>
-<li>Reference</li>
-<li>Pregled</li>
-</ol>
 <li>Opis aplikacije</li>
 <ol>
 <li>Perspektiva proizvoda</li>
@@ -26,11 +21,26 @@
 <h2>1. Uvod</h2>
 Motivacija za izradu aplikacije je digitalizacija i olakšavanje administracije ocjena učenika u osnovnim školama. Trenutno je izdana Web aplikacija od strane CARNet-a, koji je potpuno ovisan o Web-u, što znači da bez Internetske konekcije korisnik nema pristup aplikaciji. Zbog prevelike ovisnosti aplikacije o Internetu, pojavila se potreba za korištenjem aplikacije i bez internetske veze. Ovdje sam došao na ideju izrade desktop aplikacije kojom bi profesori imali automatiziran pristup podacima o učenicima i ocjenama.
 
+Aplikacija se može izvoditi na svim računalima koje imaju instaliran .NET Framework verziju 4.4. ili višu. Aplikacija troši vrlo malo računalnih resursa te se relativno brzo i izvodi. Također, nakon testiranja, potvrđena je prisustnost vrlo malo grešaka u aplikaciji, te bi korištenje same aplikacije moralo biti poprilično jednostavno.
+
+<h2>2. Opis aplikacije</h2>
+<h3>2.1. Funkcionalnost aplikacije</h3>
+Aplikacija je temeljena na bazi podataka, čiji se ERA model nalazi u nastavku dokumentacije.
+Smisao aplikacije je administracija ocjena učenika iz pojedinih predmeta, u različitim školama.
+
+Svaka škola ima svojeg administratora koji kreira korisnike(učitelji učenike) i razrede.
+Svaki učitelj ima jedan razred kojem je razrednik, te kojem predaje sve predmete, stoga ima mogućnost dojeljivati ocjene iz svih predmeta učenicima razreda kome je taj učitelj razrednik.
+Svaki učenik ima kreiran svoj korisnički račun te ima mogućnost uvida svojih ocjena u svakom trenutku.
+
+<h3>2.2. Uloge u aplikaciji</h3>
 Aplikacija ima nekoliko uloga:
 <ul>
     <li>Administrator</li>
-    <li>Profesor</li>
+    <li>Učitelj</li>
     <li>Učenik</li>
 </ul>
+Administrator je odgovoran za kreiranje korisnika - učenici i profesori, te za kreiranje razreda, dodjeljivanje razrednika razredu i za svrstavanje učenika u razrede.
 
-Aplikacija se može izvoditi na svim računalima koje imaju instaliran .NET Framework verziju 4.4. ili višu. Aplikacija troši vrlo malo računalnih resursa te se relativno brzo i izvodi. Također, nakon testiranja, potvrđena je prisustnost vrlo malo grešaka u aplikaciji, te bi korištenje same aplikacije moralo biti poprilično jednostavno.
+Uloga učitelja je odgovorna za dodjeljivanje ocjena učenicima iz pojedinih predmeta. Budući da je aplikacija namijenjena za osnivne škole, od 1. do 4. razreda, svaki razred u svakoj školi ima unaprijed predodređene predmete (Hrvatski jezik, Matematika, Priroda i društvo, ...).
+
+Uloga učenika omogućuje isključivo pregled učenikovih ocjena iz svih predmeta koje učenik pohađa.
