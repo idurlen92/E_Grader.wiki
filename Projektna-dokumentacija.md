@@ -27,15 +27,15 @@ Plan projekta
 
 <strong>Članovi tima:</strong> Ivan Durlen, 3. godina IS, izvanredni student
 
-<p style="text-align: justify">Motivacija za izradu aplikacije je digitalizacija i olakšavanje administracije ocjena učenika u osnovnim školama.
-Trenutno je izdana Web aplikacija od strane CARNet-a, koji je potpuno ovisan o Web-u, što znači da bez Internetske konekcije korisnik nema pristup aplikaciji.</p>
-Zbog prevelike ovisnosti aplikacije o Internetu, pojavila se potreba za korištenjem aplikacije i bez internetske veze. Ovdje sam došao na ideju izrade desktop aplikacije kojom bi profesori imali automatiziran pristup podacima o učenicima i ocjenama.
-
+<p>Motivacija za izradu aplikacije je digitalizacija i olakšavanje administracije ocjena učenika u osnovnim školama.
+Trenutno je izdana Web aplikacija od strane CARNet-a, koji je potpuno ovisan o Web-u, što znači da bez Internetske konekcije korisnik nema pristup aplikaciji.
+Zbog prevelike ovisnosti aplikacije o Internetu, pojavila se potreba za korištenjem aplikacije i bez internetske veze. Ovdje sam došao na ideju izrade desktop aplikacije kojom bi profesori imali automatiziran pristup podacima o učenicima i ocjenama.</p>
+<p>
 Programski proizvod je razvijan prema faznom pristupu razvoja, prema vodopadnom modelu.
 Projekt je započet analizom problemske domene, nakon kojih je izrađen grubi opis budućeg sustava i njegovo funkcioniranje. Zatim je slijedila analiza i specifikacija zahtjeva.
 Nakon tih faza, počeo je stvarni razvoj projekta - implementacija proizvoda.
 U toj fazi sam se vratio nakon nekog vremena nakon analizu i specifikaciju zahtjeva radi promjene potreba korisnika i drugačijih poslonih pravila. Ovdje se također obuhvatilo testiranje sustava i pojedinih modula.
-Na kraju implementacije je slijedila isporuka programskog proizvoda. 
+Na kraju implementacije je slijedila isporuka programskog proizvoda.</p>
 
 <h2>2. Pregled projekta</h2>
 <h3>2.1. Svrha projekta</h3>
