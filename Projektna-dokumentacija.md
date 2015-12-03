@@ -69,7 +69,7 @@ Planiranje projekta je proces čiji je ishod shvaćanje funkcioniranja postojeć
 Ovdje je obavezna suradnja izvođača projekta i naručitelja projekta kako bi se što bolje i kvalitetnije opisao i shvatio postojeći sustav te kako bi se izradila dobra struktura budućeg sustava.
 
 U ovome projektu je najviše komunikacije postignuto s temeljnim korisnicima aplikacije - profesorima.
-Dakle, detaljno su analiziranje njihove specifikacije i zahtjevi, kako bi se razvoj projekta razvijati u dobrom smjeru.
+Dakle, detaljno su analiziranje njihove specifikacije i zahtjevi, kako bi se razvoj projekta nastavio razvijati u dobrom smjeru.
 
  
 
