@@ -89,6 +89,7 @@ Sam tijek projekta je već opisan u uvodnom dijelu, gdje piše da je projekt raz
 ![](https://github.com/idurlen92/E_Grader/blob/master/Slike/MS%20Project%20-%20Zada%C4%87e.png?raw=true)
 
 <h3>3.3. Proračun projekta</h3>
+Troškovi projekta su opisani u tablici ispod:
 
 ![Troskovi](https://github.com/idurlen92/E_Grader/blob/master/Slike/Tro%C5%A1kovi%20projekta.png?raw=true)
 
