@@ -74,3 +74,13 @@ U aplikaciji je ograničeno čak da ocjena iz pojedine rubrike pojedinog predmet
 ![Ae](https://github.com/idurlen92/E_Grader/blob/master/Resursi/Kreiranje%20ucenika.jpg?raw=true)
 <br/>
 ![aefea](https://raw.githubusercontent.com/idurlen92/E_Grader/master/Resursi/Pregled%20ocjena.jpg)
+
+<h3>3.3. Use Case dijagrami </h3>
+![EGa](https://github.com/idurlen92/E_Grader/blob/master/Resursi/juskejs.jpg?raw=true)
+
+<br/><h3>3.4. Dijagram klasa </h3>
+![](https://github.com/idurlen92/E_Grader/blob/master/Resursi/klas.jpg?raw=true)
+
+<br/>3.5. XML<br/>
+se nalazi na [linku](https://github.com/idurlen92/E_Grader/blob/master/Resursi/EGrader.XML)
+
