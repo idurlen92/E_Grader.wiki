@@ -44,3 +44,7 @@ Uloga učitelja je odgovorna za dodjeljivanje ocjena učenicima iz pojedinih pre
 Uloga učenika omogućuje isključivo pregled učenikovih ocjena iz svih predmeta koje učenik pohađa.
 
 <h3>2.3. Zahtjevi aplikacije</h3>
+
+Aplikacija radi na svim Windows operacijskim sustavima, gdje je instaliran .NET Framework 4.4 ili više.
+Također, zahtjev aplikacije je prethodno instaliran PostgreSQL server, gdje će biti smještena baza aplikacije.
+
