@@ -41,4 +41,12 @@ Na kraju implementacije je slijedila isporuka programskog proizvoda.
 <h3>2.1. Svrha projekta</h3>
 U skladu s IEEE standardom, ovaj dokument pružati će opis funkcionalnosti aplikacije E-imenik. U dokumentu se nalaze tehničke, softverske te korisničke specifikacije.
 
+<h3>2.2. Sistemska svojstva</h3>
+Aplikacija je ograničena na izvođenje na stolnim računalima, na operacijskom sustavu Windows.
+Implementacija je izvršena u programskom jeziku Visual C#.NET, te se u pozadini nalazi PostgreSQL sustav za upravljanje bazom podataka, koji je otvorenog koda.
+
+Aplikacija se može izvoditi na svim računalima koje imaju instaliran .NET Framework verziju 4.4. ili višu.
+Aplikacija troši vrlo malo računalnih resursa te se relativno brzo i izvodi.
+Također, nakon testiranja, potvrđena je prisustnost vrlo malo grešaka u aplikaciji, te bi korištenje same aplikacije moralo biti poprilično jednostavno.
+
 
