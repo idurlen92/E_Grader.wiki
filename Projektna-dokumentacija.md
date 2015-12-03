@@ -49,4 +49,18 @@ Aplikacija se može izvoditi na svim računalima koje imaju instaliran .NET Fram
 Aplikacija troši vrlo malo računalnih resursa te se relativno brzo i izvodi.
 Također, nakon testiranja, potvrđena je prisustnost vrlo malo grešaka u aplikaciji, te bi korištenje same aplikacije moralo biti poprilično jednostavno.
 
+<h3>2.3. Funcionalnost aplikacije</h3>
+Aplikacija ima nekoliko uloga:<br/>
+<ul>
+<li>Administrator</li>
+<li>Profesor</li>
+<li>Učenik</li>
+</ul>
+
+Administrator je odgovoran za kreiranje korisnika - učenici i profesori, te za kreiranje razreda, dodjeljivanje
+razrednika razredu i za svrstavanje učenika u razrede.
+
+Uloga profesora je odgovorna za dodjeljivanje ocjena učenicima iz pojedinih predmeta. Budući da je aplikacija namijenjena za osnivne škole, od 1. do 4. razreda, svaki razred u svakoj školi ima unaprijed predodređene predmete (Hrvatski jezik, Matematika, Priroda i društvo, ...).
+
+Uloga učenika omogućuje isključivo pregled učenikovih ocjena iz svih predmeta koje učenik pohađa.
 
