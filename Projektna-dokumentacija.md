@@ -72,7 +72,7 @@ U ovome projektu je najviše komunikacije postignuto s temeljnim korisnicima apl
 Dakle, detaljno su analiziranje njihove specifikacije i zahtjevi, kako bi se razvoj projekta nastavio razvijati u dobrom smjeru.
 
 <h3>3.1. Projektni tim</h3>
-Projektni tim se sastoji od samo jedne osobe, mene, koja je obuhvatila sve uloge u procesu razvoja ovog programskog proizvoda, a uloge su:
+Projektni tim se sastoji od samo jedne osobe, mene, koja je obuhvatila sve uloge u procesu razvoja ovog programskog proizvoda, a uloge su sljedeće:
 <ol>
 <li>Projektni menadžer</li>
 <li>Softver developer</li>
@@ -94,4 +94,5 @@ Troškovi projekta su opisani u tablici ispod:
 ![Troskovi](https://github.com/idurlen92/E_Grader/blob/master/Slike/Tro%C5%A1kovi%20projekta.png?raw=true)
 
 <h2>4. Ponuda kupcu</h2>
+
 Nalazi se na sljedećem [linku](https://github.com/idurlen92/E_Grader/blob/master/Slike/Tro%C5%A1kovi%20projekta.png?raw=true)
