@@ -10,8 +10,9 @@
 <li>Dijagrami i ostali dokumenti</li>
 <ol>
 <li>ERA model</li>
+<li>Dijagram aktivnosti</li>
+<li>Use case dijagram</li>
 <li>Dijagram klasa</li>
-<li>TODO:</li>
 </ol>
 </ol>
 
