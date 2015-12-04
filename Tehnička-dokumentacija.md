@@ -41,7 +41,7 @@ Administrator je odgovoran za kreiranje korisnika - učenici i profesori, te za 
 
 Uloga učitelja je odgovorna za dodjeljivanje ocjena učenicima iz pojedinih predmeta. Budući da je aplikacija namijenjena za osnivne škole, od 1. do 4. razreda, svaki razred u svakoj školi ima unaprijed predodređene predmete (Hrvatski jezik, Matematika, Priroda i društvo, ...).
 
-Uloga učenika omogućuje isključivo pregled učenikovih ocjena iz svih predmeta koje učenik pohađa.
+Uloga učenika omogućuje isključivo pregled učenikovih ocjena iz svih predmeta koje učenik sluša. Jedino učitelj ima CRUD pravo nad ocjenama.
 
 <h3>2.3. Zahtjevi aplikacije</h3>
 
