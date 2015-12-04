@@ -83,4 +83,7 @@ U aplikaciji je ograničeno čak da ocjena iz pojedine rubrike pojedinog predmet
 
 <br/><h3/>3.5. XML</h3>
 se nalazi na [linku](https://github.com/idurlen92/E_Grader/blob/master/Resursi/EGrader.XML)
+<<<<<<< HEAD
 
+=======
+>>>>>>> 3426828cf839d02f83745db3f6e891a6c84a1f6a

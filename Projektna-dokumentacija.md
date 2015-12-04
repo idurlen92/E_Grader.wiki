@@ -95,4 +95,7 @@ Troškovi projekta su opisani u tablici ispod:
 
 <h2>4. Ponuda kupcu</h2>
 Nalazi se na sljedećem [linku](https://github.com/idurlen92/E_Grader/blob/master/Slike/Tro%C5%A1kovi%20projekta.png?raw=true)
+<<<<<<< HEAD
 
+=======
+>>>>>>> 3426828cf839d02f83745db3f6e891a6c84a1f6a
